@@ -63,29 +63,3 @@ curl -X POST http://localhost/api/generate-data || http://localhost/api/generate
 Готовый пользователь:
 логин: qwe
 пароль: qweqwe
-
-edupath-ai/
-├── backend/               # FastAPI приложение
-│   ├── app/
-│   │   ├── api/          # API эндпоинты
-│   │   ├── core/         # Конфигурация
-│   │   ├── models/       # SQLAlchemy модели
-│   │   ├── schemas/      # Pydantic схемы
-│   │   ├── services/     # Бизнес-логика
-│   │   └── main.py       # Точка входа
-│   └── requirements.txt  # Python зависимости
-│
-├── database/             # БД 
-│
-├── frontend/             # Vue.js приложение
-│   ├── src/
-│   │   ├── components/   # Vue компоненты
-│   │   ├── views/        # Страницы
-│   │   ├── stores/       # Pinia store
-│   │   ├── router/       # Маршрутизация
-│   │   └── services/     # API сервисы
-│   └── package.json      # NPM зависимости
-│
-├── docker-compose.yml    # Запуск проекта
-├── .env.example          # Пример переменных окружения
-└── README.md             # Документация
