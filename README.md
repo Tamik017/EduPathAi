@@ -31,7 +31,6 @@ EduPath AI - это веб-платформа для персонализиро�
 
 ### Инфраструктура
 - **Docker** & **Docker Compose** - контейнеризация
-- **Nginx** - reverse proxy
 - **PostgreSQL** - база данных
 - **pgAdmin** - управление БД
 - **DBeaver** - управление БД
@@ -45,7 +44,6 @@ EduPath AI - это веб-платформа для персонализиро�
 
 1. **Клонируйте репозиторий**
 git clone <repository-url>
-cd edupath-ai
 
 2. Настройте переменные окружения
 .env
@@ -75,8 +73,7 @@ edupath-ai/
 │   │   ├── schemas/      # Pydantic схемы
 │   │   ├── services/     # Бизнес-логика
 │   │   └── main.py       # Точка входа
-│   ├── requirements.txt  # Python зависимости
-│   └── Dockerfile        # Docker образ бэкенда
+│   └── requirements.txt  # Python зависимости
 │
 ├── database/             # БД 
 │
@@ -87,12 +84,8 @@ edupath-ai/
 │   │   ├── stores/       # Pinia store
 │   │   ├── router/       # Маршрутизация
 │   │   └── services/     # API сервисы
-│   ├── package.json      # NPM зависимости
-│   └── Dockerfile        # Docker образ фронтенда
+│   └── package.json      # NPM зависимости
 │
-├── nginx/                # Nginx конфигурация
-│   └── nginx.conf
-│
-├── docker-compose.yml    # Оркестрация сервисов
+├── docker-compose.yml    # Запуск проекта
 ├── .env.example          # Пример переменных окружения
 └── README.md             # Документация
